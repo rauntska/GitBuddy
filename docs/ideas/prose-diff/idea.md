@@ -1,3 +1,5 @@
+> **Status: Implemented** — see commit history for the shipped code.
+
 # Prose Diff — Reviewing Markdown by Meaning, Not by Line
 
 > Visual mockup: [`mockup.html`](mockup.html) — open in a browser. Switches between Source and

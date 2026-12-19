@@ -1,3 +1,5 @@
+> **Status: Implemented** — see commit history for the shipped code.
+
 # Visual Polish & Micro-interactions
 
 ## Context
