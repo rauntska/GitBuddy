@@ -2,6 +2,8 @@
 
 A modern, dark-themed dashboard for tracking GitHub pull requests across an organization. Built with .NET 9.0 Web API and Vue 3, with real-time updates over SignalR and a full PR review experience (diffs, comments, reviews, analytics).
 
+![GitBuddy dashboard with pull requests grouped by status](docs/screenshots/dashboard.png)
+
 ## Features
 
 - GitHub OAuth sign-in with JWT sessions; role-based access (`Admin`, `Developer`)
@@ -19,6 +21,40 @@ A modern, dark-themed dashboard for tracking GitHub pull requests across an orga
 - Browser notifications and favicon badge for unread PRs
 - Auto-refresh with configurable intervals for PRs and branches, plus manual refresh
 - Compact, responsive dark theme UI
+
+## Screenshots
+
+All screenshots use made-up demo data.
+
+### Pull request overview
+Description, reviewers, review timeline, priority and CI checks on one page.
+
+![Pull request page with description, reviewers, timeline and CI checks](docs/screenshots/pull-request.png)
+
+### Code review
+Split or unified diffs with syntax highlighting, a file tree and threaded comments.
+
+![Split diff with an open comment thread](docs/screenshots/code-review.png)
+
+### Prose diff for Markdown
+Review documentation changes as formatted text, with changed words highlighted and a map of changed sections.
+
+![Markdown file shown as a prose diff](docs/screenshots/prose-diff.png)
+
+### Create a pull request
+Compare branches, check the commits and open a pull request without leaving the dashboard.
+
+![Create pull request dialog with a branch comparison](docs/screenshots/create-pr.png)
+
+### Analytics
+Throughput, cycle time, reviewer activity and bottlenecks (admin only).
+
+![Analytics page with a chart of opened and merged pull requests](docs/screenshots/analytics.png)
+
+### Automations
+Rules that label pull requests, request reviews or post to Teams when GitHub events arrive, with a dry-run mode and a run log (admin only).
+
+![Automation rules with a run log](docs/screenshots/automations.png)
 
 ## Architecture
 
